@@ -271,7 +271,7 @@ For Spicer India: a Django portal that gives every product a QR code, tracks its
 
 Fun project showcasing problem-solving, OOP and deployment experimentation: maze, collisions, scoring and a distinct chase pattern per ghost.
 
-<sub>▸ Watch Pac-Man eat my contribution graph in [EXTENDED TELEMETRY](#arcade).</sub>
+<sub>▸ Watch Pac-Man eat my contribution graph in [ARCADE MODE](#arcade).</sub>
 
 <img src="https://img.shields.io/badge/Python-14171D?style=for-the-badge&logo=python&logoColor=FFC300" alt="Python"> <img src="https://img.shields.io/badge/Pygame-14171D?style=for-the-badge" alt="Pygame">
 
@@ -437,8 +437,7 @@ Freelance, two-developer team: an 8-page site for a valuation firm with 51 branc
 
 <a name="arcade"></a>
 
-<details>
-<summary><b>▸ OPEN EXTENDED TELEMETRY · snake and Pac-Man eat my contribution graph</b></summary>
+**ARCADE MODE** // Contribution graph
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amit-S-Terdal/Amit-S-Terdal/output-arcade/pacman-contribution-graph-dark.svg">
@@ -452,8 +451,6 @@ Freelance, two-developer team: an 8-page site for a valuation firm with 51 branc
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Amit-S-Terdal/Amit-S-Terdal/output/github-snake.svg">
   <img src="https://raw.githubusercontent.com/Amit-S-Terdal/Amit-S-Terdal/output/github-snake.svg" width="100%" alt="Snake eating my GitHub contribution graph">
 </picture>
-
-</details>
 
 <p align="right"><a href="#hud"><sub>↑ RETURN TO HUD</sub></a></p>
 
