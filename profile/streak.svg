@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Contribution streak: awaiting the first telemetry workflow run" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SF Mono',SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono','Courier New',monospace">
+<title>Contribution streak: awaiting the first telemetry workflow run</title>
+<style>
+text{white-space:pre}
+.o{animation:fadein .01s linear both}
+.fade{animation:fadein .6s ease-out both}
+.blink{animation:blink 1.1s steps(1,end) infinite}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.typ{transform:scaleX(0);transform-box:fill-box;transform-origin:right}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@keyframes pulse{50%{opacity:.25}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+@keyframes typ{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs></defs>
+<rect x="0.5" y="0.5" width="494" height="194" rx="12" fill="#0A0C10" stroke="#3A2A12" stroke-width="1"/>
+<path d="M10 26V10H26 M469 10H485V26 M485 169V185H469 M26 185H10V169" fill="none" stroke="#FFC300" stroke-width="2" opacity="0.9"/>
+<text x="247.5" y="83.5" font-size="14" fill="#FFC300" font-weight="800" text-anchor="middle" font-family="'Orbitron','Rajdhani','Segoe UI','Helvetica Neue',Arial,sans-serif" textLength="77.16" lengthAdjust="spacing">STREAK</text>
+<text x="247.5" y="109.5" font-size="11" fill="#9AA4B2" text-anchor="middle" textLength="270.6" lengthAdjust="spacing">Contribution streak · awaiting first sync</text>
+<text x="247.5" y="129.5" font-size="10" fill="#7DF9FF" text-anchor="middle" textLength="204" lengthAdjust="spacing">Actions → telemetry → Run workflow</text>
+<circle cx="194.92" cy="78.5" r="4" fill="#FF9F1C" class="pulse"/>
+</svg>

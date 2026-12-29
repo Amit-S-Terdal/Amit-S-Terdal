@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-armor.svg",
+  "backgroundColor": "#0A0C10",
+  "foregroundColor": "#EDEDED",
+  "strongColor": "#FFC300",
+  "weakColor": "#9AA4B2",
+  "radarColor": "#7DF9FF",
+  "growingAnimation": true,
+  "contribColors": [
+    "#1A1D24",
+    "#5C0A10",
+    "#9E0F1A",
+    "#E0301E",
+    "#FFC300"
+  ]
+}

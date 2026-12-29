@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="850" viewBox="0 0 1280 850" role="img" aria-label="3D contribution city: awaiting the first telemetry workflow run" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SF Mono',SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono','Courier New',monospace">
+<title>3D contribution city: awaiting the first telemetry workflow run</title>
+<style>
+text{white-space:pre}
+.o{animation:fadein .01s linear both}
+.fade{animation:fadein .6s ease-out both}
+.blink{animation:blink 1.1s steps(1,end) infinite}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.typ{transform:scaleX(0);transform-box:fill-box;transform-origin:right}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@keyframes pulse{50%{opacity:.25}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+@keyframes typ{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs></defs>
+<rect x="0.5" y="0.5" width="1279" height="849" rx="12" fill="#0A0C10" stroke="#3A2A12" stroke-width="1"/>
+<path d="M10 26V10H26 M1254 10H1270V26 M1270 824V840H1254 M26 840H10V824" fill="none" stroke="#FFC300" stroke-width="2" opacity="0.9"/>
+<text x="640" y="394.2" font-size="30.8" fill="#FFC300" font-weight="800" text-anchor="middle" font-family="'Orbitron','Rajdhani','Segoe UI','Helvetica Neue',Arial,sans-serif" textLength="581.24" lengthAdjust="spacing">3D CONTRIBUTION CITY</text>
+<text x="640" y="451.4" font-size="24.2" fill="#9AA4B2" text-anchor="middle" textLength="609.84" lengthAdjust="spacing">3D contribution city · awaiting first sync</text>
+<text x="640" y="495.4" font-size="22" fill="#7DF9FF" text-anchor="middle" textLength="448.8" lengthAdjust="spacing">Actions → telemetry → Run workflow</text>
+<circle cx="318.58" cy="383.2" r="8.8" fill="#FF9F1C" class="pulse"/>
+</svg>
