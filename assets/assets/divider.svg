@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="img" aria-label="Section divider: a hairline with a small four-point star" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SF Mono',SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono','Courier New',monospace">
+<title>Section divider: a hairline with a small four-point star</title>
+<style>
+text{white-space:pre}
+.o{animation:fadein .01s linear both}
+.fade{animation:fadein .6s ease-out both}
+.blink{animation:blink 1.1s steps(1,end) infinite}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.typ{transform:scaleX(0);transform-box:fill-box;transform-origin:right}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@keyframes pulse{50%{opacity:.25}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+@keyframes typ{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="dl" x1="0" x2="1"><stop offset="0" stop-color="#EBE7DF" stop-opacity="0"/><stop offset=".5" stop-color="#EBE7DF" stop-opacity=".22"/><stop offset="1" stop-color="#EBE7DF" stop-opacity="0"/></linearGradient></defs>
+<rect x="0" y="13.5" width="560" height="1" fill="url(#dl)"/><rect x="640" y="13.5" width="560" height="1" fill="url(#dl)"/><path d="M600 6L602.24 11.76L608 14L602.24 16.24L600 22L597.76 16.24L592 14L597.76 11.76Z" fill="#A9C6FF"/><circle cx="574" cy="14" r="1.4" fill="#EBE7DF" opacity="0.5"/><circle cx="626" cy="14" r="1.4" fill="#EBE7DF" opacity="0.5"/><circle cx="556" cy="14" r="1" fill="#EBE7DF" opacity="0.35"/><circle cx="644" cy="14" r="1" fill="#EBE7DF" opacity="0.35"/>
+</svg>
