@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" role="img" aria-label="Ursa Minor, drawn as a small constellation" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SF Mono',SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono','Courier New',monospace">
+<title>Ursa Minor, drawn as a small constellation</title>
+<style>
+text{white-space:pre}
+.o{animation:fadein .01s linear both}
+.fade{animation:fadein .6s ease-out both}
+.blink{animation:blink 1.1s steps(1,end) infinite}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.typ{transform:scaleX(0);transform-box:fill-box;transform-origin:right}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@keyframes pulse{50%{opacity:.25}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+@keyframes typ{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><radialGradient id="gl"><stop offset="0" stop-color="#A9C6FF" stop-opacity=".55"/><stop offset=".4" stop-color="#A9C6FF" stop-opacity=".16"/><stop offset="1" stop-color="#A9C6FF" stop-opacity="0"/></radialGradient><radialGradient id="gw"><stop offset="0" stop-color="#E7C58F" stop-opacity=".55"/><stop offset=".4" stop-color="#E7C58F" stop-opacity=".16"/><stop offset="1" stop-color="#E7C58F" stop-opacity="0"/></radialGradient></defs>
+<rect x="0" y="0" width="60" height="60" rx="14" fill="#09090B"/><rect x="0.5" y="0.5" width="59" height="59" rx="13.5" fill="none" stroke="#EBE7DF" stroke-width="1" opacity="0.12"/><path d="M12 12L19 18M19 18L26 23M26 23L31 31M31 31L36 42M36 42L48 43M48 43L46 31M46 31L31 31" stroke="#A9C6FF" stroke-opacity=".45" stroke-width="1.2" fill="none"/><circle cx="12" cy="12" r="9" fill="url(#gl)"/><circle cx="12" cy="12" r="2.85" fill="#EBE7DF"/><circle cx="19" cy="18" r="1.52" fill="#EBE7DF"/><circle cx="26" cy="23" r="1.71" fill="#EBE7DF"/><circle cx="31" cy="31" r="1.9" fill="#EBE7DF"/><circle cx="36" cy="42" r="1.71" fill="#EBE7DF"/><circle cx="48" cy="43" r="2.09" fill="#EBE7DF"/><circle cx="46" cy="31" r="2.28" fill="#EBE7DF"/>
+</svg>
