@@ -5,7 +5,7 @@
 
 <img src="assets/hero.svg" width="100%" alt="Amit S Terdal, written in starlight: points of light sweep in from beyond the edges and settle, left to right, into the name in a fine script, then Master of Science in Computer Science, Cleveland State University, resolves beneath it">
 
-**Amit S. Terdal** · M.S. Computer Science, Cleveland State University · Cybersecurity • Cloud • Data<br>
+**Amit S. Terdal** · M.S. Computer Science, Cleveland State University ·Cybersecurity • Cloud • Data<br>
 <sub>Now: Cloud & DevOps Engineering Intern · Freelance Web & App Developer · Bengaluru, India</sub>
 
 <a href="#coordinates"><picture>
